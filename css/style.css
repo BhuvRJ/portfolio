@@ -628,18 +628,68 @@ a[href^="mailto"]::after {
 .sidebar nav a.nav-midas {
   color: var(--accent);
   font-weight: 500;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
 }
 
-.sidebar nav a.nav-midas::before {
-  content: "";
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  flex-shrink: 0;
+/* The nav is a flex column, so links stretch to the sidebar's width. Shrink this one
+   to its text, otherwise the shine band crosses empty space beside the word. */
+.sidebar nav a.nav-midas {
+  align-self: flex-start;
+}
+
+/* Shine on "midas" for the first 30 seconds of a visit. js/theme.js adds the
+   midas-shine-on class and takes it off when the 30 seconds are up, so moving
+   between pages later does not replay it.
+   The text is painted with a gradient three times its own width: accent, a white
+   band, accent. Sliding the gradient moves the band across the letters, and a soft
+   glow rises and falls with it. Each cycle is one sweep followed by a rest. */
+.sidebar nav a.nav-midas.midas-shine-on {
+  --midas-shine: #ffffff;
+  --midas-glow: rgba(243, 88, 64, 0.85);
+  background-image: linear-gradient(
+    100deg,
+    var(--accent) 0%,
+    var(--accent) 34%,
+    var(--midas-shine) 45%,
+    var(--midas-shine) 55%,
+    var(--accent) 66%,
+    var(--accent) 100%
+  );
+  background-size: 300% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: midas-shine 2.6s ease-in-out infinite;
+}
+
+/* On the light page a white band would make the letters vanish, so use a soft tint. */
+[data-theme="light"] .sidebar nav a.nav-midas.midas-shine-on {
+  --midas-shine: #ffb9ac;
+  --midas-glow: rgba(243, 88, 64, 0.55);
+}
+
+@keyframes midas-shine {
+  0% {
+    background-position: 100% 0;
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  25% {
+    filter: drop-shadow(0 0 7px var(--midas-glow));
+  }
+  50% {
+    background-position: 0% 0;
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  100% {
+    background-position: 0% 0;
+    filter: drop-shadow(0 0 0 transparent);
+  }
+}
+
+/* Hover needs a flat colour, so drop the gradient paint while hovered. */
+.sidebar nav a.nav-midas.midas-shine-on:hover {
+  background-image: none;
+  -webkit-text-fill-color: currentColor;
 }
 
 .sidebar nav a.nav-midas:hover {

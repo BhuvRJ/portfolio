@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19T01:28:48.660Z",
+  "generated": "2026-11-22T05:06:54.923Z",
   "site": "https://bhuvanrj.me/portfolio/",
   "person": {
     "name": "Bhuvan Rajanahally Jayakumar",
@@ -86,6 +86,11 @@
         "description": "Worked on an AI-assisted yoga coach for physical therapy recovery. Built a 10,000+ image dataset with custom anatomical keypoints defined alongside doctors, along with the annotation tooling and validation pipelines to keep it consistent as the team scaled."
       },
       {
+        "company": "Avocado",
+        "role": "Co-founder & CTO, 2021",
+        "description": "My first startup, started with a friend in Hassan between the two COVID lockdowns. It was a meal subscription: people picked lunch by cuisine (South Indian, North Indian, Udupi), calories and dietary restrictions, and we delivered it fresh and hot at lunch time to wherever they were that day, at a steady price. I scraped restaurants and menus from Google Maps to build the list of offerings. We were part of the MERISE incubator for a short time, and had to shut it down when the second lockdown came and the team disbanded."
+      },
+      {
         "company": "Early Career Innovator Award",
         "role": "University of Southern California, 2025",
         "description": ""
@@ -96,6 +101,9 @@
       "Andrej Karpathy's lectures and talks on neural networks",
       "Dalton Caldwell & Michael Seibel: \"How to Deal with Setbacks\" (YouTube)",
       "Dalton Caldwell & Michael Seibel: \"How Generosity Built Tech Giants\" (YouTube)",
+      "Y Combinator's videos, including Startup School",
+      "MKBHD",
+      "How Money Works",
       "Computerphile",
       "Two Minute Papers"
     ],

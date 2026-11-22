@@ -62,7 +62,7 @@ Agentic AI and LLM engineering lead on purpose, both in the core chips and as th
 
 ## Midas page
 
-`midas.html` on the long site, first in the sidebar nav (`.nav-midas`, accent dot) on every long page, above Now. Midas leads, About is last. The page is a short hero (what Midas is) plus an `updates` list, newest first: each update is one `<li class="midas-update">` with a `.midas-update-meta` line ("Week N, date"). Images go in a `.midas-figure`, capped at 300px wide.
+`midas.html` on the long site, first in the sidebar nav (`.nav-midas`, accent colour, no dot: the user removed it 2026-11-21) on every long page, above Now. Midas leads, About is last. The page is a short hero (what Midas is) plus an `updates` list, newest first: each update is one `<li class="midas-update">` with a `.midas-update-meta` line ("Week N, date"). Images go in a `.midas-figure`, capped at 300px wide.
 
 **Landing page (2026-11-18):** `midas/index.html`, live at `https://bhuvanrj.me/portfolio/midas/`, is the public Midas link (used as the startup URL on accelerator applications). Single file, inline CSS, no JS, in Midas's own design language (midas repo `docs/DESIGN.md`: black and white, the written "Midas" in Caveat Bold from `midas/Caveat-Bold.ttf`, light and dark by system setting), not the portfolio's style. Three "Get Midas" buttons go to the public TestFlight link `https://testflight.apple.com/join/JpYmDbsC`. Copy follows midas-intel `docs/word-list.md`. `midas.html` links to it with a plain text link in the hero. After any edit run `node scripts/check-midas-landing.js` (buttons, local files, sitemap entry, no em dashes) as well as `node scripts/build.js`.
 
@@ -71,7 +71,9 @@ Photos from iPhone carry an EXIF orientation tag that `sips -r` does not bake in
 ## Open items
 
 - **"Now" (`index.html`) is stale**: still says March 2026. Needs an October 2026 rewrite. Its meta description is the one meta tag the build does not generate; update by hand when "Now" changes.
-- **Midas** is a placeholder on the short page and is named in `the-case-for-personal-software.html`. Awaiting a real description from the user.
+- **Midas on the short page (2026-11-21):** first card in Selected work (`data-project="midas"`), with its own `projects-data` entry. It has no twin in `projects.html`; its long-site twin is `midas.html`. Wording and numbers (17 TestFlight users, 70 of 80 edits passed) come from the resume, so change all three together. `node scripts/check-work-cards.js` checks every card has data, Midas is first and both resume copies match.
+- **Avocado (2026-11-21):** the user's first startup (Hassan, 2021) is on `about.html` only, by his choice. Not on the short page and not on the resume.
+- **Resume:** the same PDF lives in `assets/` and `work/assets/`. Replace both together.
 - **GCSP summer internship** is not on the site. Awaiting details and a LinkedIn link.
 - **Stylebot tech tags and the GSoC bullets** are Claude's wording, never reviewed by the user.
 - Search Console: still worth changing internal `href="index.html"` links to `href="./"`.

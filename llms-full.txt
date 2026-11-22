@@ -3,7 +3,7 @@
 Bhuvan Rajanahally Jayakumar · Graduate Student, Computer Science, University of Southern California
 Site: https://bhuvanrj.me/portfolio/ · Email: rajanaha@usc.edu · GitHub: https://github.com/BHUVAN-RJ · LinkedIn: https://www.linkedin.com/in/bhuvan-rajanahally-jayakumar · Resume: https://bhuvanrj.me/portfolio/assets/Bhuvan_Rajanahally_Jayakumar_Resume.pdf
 
-This file is the whole site flattened to markdown. Generated 2026-11-19 from the HTML source. Structured version: https://bhuvanrj.me/portfolio/data.json
+This file is the whole site flattened to markdown. Generated 2026-11-22 from the HTML source. Structured version: https://bhuvanrj.me/portfolio/data.json
 
 ---
 
@@ -65,6 +65,10 @@ Built a grammar enforcement system from scratch for content-sensitive media comp
 
 Worked on an AI-assisted yoga coach for physical therapy recovery. Built a 10,000+ image dataset with custom anatomical keypoints defined alongside doctors, along with the annotation tooling and validation pipelines to keep it consistent as the team scaled.
 
+**Avocado**, Co-founder & CTO, 2021
+
+My first startup, started with a friend in Hassan between the two COVID lockdowns. It was a meal subscription: people picked lunch by cuisine (South Indian, North Indian, Udupi), calories and dietary restrictions, and we delivered it fresh and hot at lunch time to wherever they were that day, at a steady price. I scraped restaurants and menus from Google Maps to build the list of offerings. We were part of the MERISE incubator for a short time, and had to shut it down when the second lockdown came and the team disbanded.
+
 **Early Career Innovator Award**, University of Southern California, 2025
 
 
@@ -75,6 +79,9 @@ Worked on an AI-assisted yoga coach for physical therapy recovery. Built a 10,00
 - Andrej Karpathy's lectures and talks on neural networks
 - Dalton Caldwell & Michael Seibel: "How to Deal with Setbacks" (YouTube)
 - Dalton Caldwell & Michael Seibel: "How Generosity Built Tech Giants" (YouTube)
+- Y Combinator's videos, including Startup School
+- MKBHD
+- How Money Works
 - Computerphile
 - Two Minute Papers
 
