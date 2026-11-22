@@ -43,8 +43,14 @@
       <section class="midas-hero">
         <h1 class="midas-title">Midas</h1>
         <p class="midas-sub">Personal software, made for one person.</p>
-        <p>Almost every piece of software on your phone was made for millions of people at once, which is why so much of it only almost fits. You learn its habits and work around the parts that don't suit you, and after a while you stop noticing you're doing it. Personal software starts from the other end. It's made for one person, or a handful of people who know each other, and it only has to make sense to them. For most of the history of computing that was never worth anyone's time, because making software was slow and expensive and only paid off when millions of people used it. That has changed a lot in the last couple of years. Midas is my attempt at letting anyone have software of their own.</p>
+        <!-- Plays on arrival with sound where the browser allows it. The script at the end of
+             this page falls back to muted play and turns sound on at the first tap or key press. -->
+        <figure class="midas-video midas-hero-video">
+          <video id="midas-hero-video" src="midas/repair-demo.mp4" poster="midas/repair-demo-poster.jpg" controls playsinline preload="auto"></video>
+          <figcaption id="midas-sound-hint" hidden>Tap anywhere for sound.</figcaption>
+        </figure>
         <p><a href="midas/">Get Midas on TestFlight</a></p>
+        <p>Almost every piece of software on your phone was made for millions of people at once, which is why so much of it only almost fits. You learn its habits and work around the parts that don't suit you, and after a while you stop noticing you're doing it. Personal software starts from the other end. It's made for one person, or a handful of people who know each other, and it only has to make sense to them. For most of the history of computing that was never worth anyone's time, because making software was slow and expensive and only paid off when millions of people used it. That has changed a lot in the last couple of years. Midas is my attempt at letting anyone have software of their own.</p>
       </section>
 
       <h2 class="section-title">updates</h2>
@@ -109,6 +115,47 @@
     <span>&copy; 2026</span>
   </footer>
   <script src="js/theme.js"></script>
+  <script>
+    // Hero video: play on arrival with sound. Browsers refuse sound until the visitor
+    // has interacted with the site, so when that happens the video starts muted and
+    // the first tap or key press anywhere on the page turns the sound on.
+    (function () {
+      var heroVideo = document.getElementById('midas-hero-video');
+      var soundHint = document.getElementById('midas-sound-hint');
+      if (!heroVideo) {
+        return;
+      }
+
+      function stopWaitingForInteraction() {
+        document.removeEventListener('pointerdown', turnSoundOn);
+        document.removeEventListener('keydown', turnSoundOn);
+      }
+
+      function turnSoundOn() {
+        heroVideo.muted = false;
+        soundHint.hidden = true;
+        stopWaitingForInteraction();
+      }
+
+      function playMutedUntilInteraction() {
+        heroVideo.muted = true;
+        soundHint.hidden = false;
+        document.addEventListener('pointerdown', turnSoundOn);
+        document.addEventListener('keydown', turnSoundOn);
+        var mutedPlayAttempt = heroVideo.play();
+        // If even muted play is refused (data saver, low power), the controls remain.
+        mutedPlayAttempt.catch(function leaveVideoPaused() {});
+      }
+
+      function playWithSound() {
+        heroVideo.muted = false;
+        var soundPlayAttempt = heroVideo.play();
+        soundPlayAttempt.catch(playMutedUntilInteraction);
+      }
+
+      playWithSound();
+    })();
+  </script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "803ee68db8aa4fab97fc5fe91245f825"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
