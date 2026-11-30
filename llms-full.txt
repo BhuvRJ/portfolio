@@ -439,7 +439,7 @@ That was it. That was the moment.
 
 ## Essays
 
-- [Subscriptionmaxxing](https://bhuvanrj.me/portfolio/subscriptionmaxxing.html) (Nov 2026, build): Using Claude Code and Codex to power my own apps with the subscriptions I already have.
+- [Subscriptionmaxxing](https://bhuvanrj.me/portfolio/subscriptionmaxxing.html) (Nov 2026, build): Powering my apps with the AI subscriptions I already have.
 - [The Case for Personal Software](https://bhuvanrj.me/portfolio/the-case-for-personal-software.html) (Sep 2026, thinking): Every app you use was built by a company that optimized it for itself.
 - [The State of Voice Agents](https://bhuvanrj.me/portfolio/state-of-voice-agents.html) (May 2026, thinking): Personality isn't the problem. Ease of use and the cost of verification are.
 - [The Evolution of Auditex](https://bhuvanrj.me/portfolio/evolution-of-auditex.html) (Mar 2026, build): How a frustrating paywall led to building a truly free, on-device TTS extension.

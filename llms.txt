@@ -13,7 +13,7 @@ Contact: rajanaha@usc.edu · [GitHub](https://github.com/BHUVAN-RJ) · [LinkedIn
 - [Projects](https://bhuvanrj.me/portfolio/projects.html): All 27 projects with descriptions, tech, and links.
 - [Essays](https://bhuvanrj.me/portfolio/essays.html): Index of essays.
 - [Work](https://bhuvanrj.me/portfolio/work/index.html): Short, visual version of the portfolio: experience, selected work, education, writing.
-- [Subscriptionmaxxing](https://bhuvanrj.me/portfolio/subscriptionmaxxing.html): Using Claude Code and Codex to power my own apps with the subscriptions I already have.
+- [Subscriptionmaxxing](https://bhuvanrj.me/portfolio/subscriptionmaxxing.html): Powering my apps with the AI subscriptions I already have.
 - [The Case for Personal Software](https://bhuvanrj.me/portfolio/the-case-for-personal-software.html): Every app you use was built by a company that optimized it for itself.
 - [The State of Voice Agents](https://bhuvanrj.me/portfolio/state-of-voice-agents.html): Personality isn't the problem. Ease of use and the cost of verification are.
 - [The Evolution of Auditex](https://bhuvanrj.me/portfolio/evolution-of-auditex.html): How a frustrating paywall led to building a truly free, on-device TTS extension.
