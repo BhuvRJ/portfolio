@@ -3,7 +3,7 @@
 Bhuvan Rajanahally Jayakumar · Graduate Student, Computer Science, University of Southern California
 Site: https://bhuvanrj.me/portfolio/ · Email: rajanaha@usc.edu · GitHub: https://github.com/BHUVAN-RJ · LinkedIn: https://www.linkedin.com/in/bhuvan-rajanahally-jayakumar · Resume: https://bhuvanrj.me/portfolio/assets/Bhuvan_Rajanahally_Jayakumar_Resume.pdf
 
-This file is the whole site flattened to markdown. Generated 2026-11-22 from the HTML source. Structured version: https://bhuvanrj.me/portfolio/data.json
+This file is the whole site flattened to markdown. Generated 2026-11-30 from the HTML source. Structured version: https://bhuvanrj.me/portfolio/data.json
 
 ---
 
@@ -439,9 +439,28 @@ That was it. That was the moment.
 
 ## Essays
 
+- [Subscriptionmaxxing](https://bhuvanrj.me/portfolio/subscriptionmaxxing.html) (Nov 2026, build): Using Claude Code and Codex to power my own apps with the subscriptions I already have.
 - [The Case for Personal Software](https://bhuvanrj.me/portfolio/the-case-for-personal-software.html) (Sep 2026, thinking): Every app you use was built by a company that optimized it for itself.
 - [The State of Voice Agents](https://bhuvanrj.me/portfolio/state-of-voice-agents.html) (May 2026, thinking): Personality isn't the problem. Ease of use and the cost of verification are.
 - [The Evolution of Auditex](https://bhuvanrj.me/portfolio/evolution-of-auditex.html) (Mar 2026, build): How a frustrating paywall led to building a truly free, on-device TTS extension.
+
+### Subscriptionmaxxing
+
+*Nov 2026 · build* · https://bhuvanrj.me/portfolio/subscriptionmaxxing.html
+
+When OpenAI announced at [DevDay](https://openai.com/index/devday-2026-recap/#do-more-with-your-chatgpt-subscription) that we could use our ChatGPT subscription in partner apps, I started wondering whether I could do the same for my own apps. Whenever one of my apps calls an API, it's asking a model to do some work. I can also do that by invoking Claude Code from a script, giving it the context, and getting a result back. So why not have the app call that script?
+
+So I started routing those requests to localhost. A small script invokes Claude Code, gets the response, and sends it back in the format the app expects. Now, whenever I find an app I want to use, I look for an open source alternative. I usually know exactly what I want from these apps. Sometimes the paid plan adds a bunch of features I technically don't need. With the source code, I can remove those, hook up Claude Code, and add the few things I actually want. That's the whole point of open source for me. I can use the app the way I want to use it.
+
+Video editing was a beautiful use case for this. I tried [Cardboard](https://www.cardboard.ai/) once. It was just awesome. I've been following the founder for a while, and I love the product. But I didn't want to pay. Video editing is a hobby for me, and I know how to do it. Still, the amount of time an editing agent saves is massive. It's too good not to use. So I looked for an alternative, found [Palmier Pro](https://github.com/palmier-io/palmier-pro), whose earlier releases are open source, and changed the source code a bit to hook up my Claude Code and remove the features I didn't need.
+
+I do the same kind of thing with Codex for my [job autopilot](https://github.com/BHUVAN-RJ/Auto-Apply). Earlier, I would run through about $10 a week in API credits tailoring resumes, and I wasn't even applying that heavily. Now I've 50x'd my applications. I get Codex through my college, and I still haven't run out of tokens. The biggest drawback is speed. Invoking the agent and getting a result takes time, but for my own apps, I'm fine with that. While writing this, I found [other people doing the same thing](https://antran.app/blogs/2025/claude_code_max_api/) and [projects that package it up properly](https://github.com/zeus-12/llm-proxy).
+
+*P.S. I use this locally for my own apps. Check your provider's terms if you try it.*
+
+[Back to essays](https://bhuvanrj.me/portfolio/essays.html)
+
+---
 
 ### The Case for Personal Software
 

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscriptionmaxxing · Bhuvan R J</title>
+  <meta name="description" content="Using Claude Code and Codex to power my own apps with the subscriptions I already have.">
+  <meta name="author" content="Bhuvan Rajanahally Jayakumar">
+  <link rel="canonical" href="https://bhuvanrj.me/portfolio/subscriptionmaxxing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bhuvan R J">
+  <meta property="og:title" content="Subscriptionmaxxing">
+  <meta property="og:description" content="Using Claude Code and Codex to power my own apps with the subscriptions I already have.">
+  <meta property="og:url" content="https://bhuvanrj.me/portfolio/subscriptionmaxxing.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Subscriptionmaxxing">
+  <meta name="twitter:description" content="Using Claude Code and Codex to power my own apps with the subscriptions I already have.">
+  <link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt">
+  <link rel="alternate" type="application/json" href="data.json" title="Site data (JSON)">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Subscriptionmaxxing",
+  "description": "Using Claude Code and Codex to power my own apps with the subscriptions I already have.",
+  "url": "https://bhuvanrj.me/portfolio/subscriptionmaxxing.html",
+  "datePublished": "2026-11-29",
+  "author": {
+    "@id": "https://bhuvanrj.me/portfolio/#person"
+  },
+  "publisher": {
+    "@id": "https://bhuvanrj.me/portfolio/#person"
+  },
+  "keywords": [
+    "Claude Code",
+    "Codex",
+    "personal software",
+    "open source"
+  ],
+  "isPartOf": {
+    "@id": "https://bhuvanrj.me/portfolio/#website"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-name"><a href="index.html">Bhuvan R J</a></div>
+    <div class="site-header-right">
+      <a class="short-link" href="work/" title="The short, visual version">Short version &rarr;</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode">&#9728;</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <a href="midas.html" class="nav-midas">Midas</a>
+        <a href="index.html">Now</a>
+        <a href="essays.html" class="active">Essays</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <article>
+        <header class="essay-header">
+          <h1>Subscriptionmaxxing</h1>
+          <p class="essay-meta-line">November 2026 &middot; build</p>
+        </header>
+
+        <div class="essay-body">
+          <p>When OpenAI announced at <a target="_blank" rel="noopener noreferrer" href="https://openai.com/index/devday-2026-recap/#do-more-with-your-chatgpt-subscription">DevDay</a> that we could use our ChatGPT subscription in partner apps, I started wondering whether I could do the same for my own apps. Whenever one of my apps calls an API, it's asking a model to do some work. I can also do that by invoking Claude Code from a script, giving it the context, and getting a result back. So why not have the app call that script?</p>
+
+          <p>So I started routing those requests to localhost. A small script invokes Claude Code, gets the response, and sends it back in the format the app expects. Now, whenever I find an app I want to use, I look for an open source alternative. I usually know exactly what I want from these apps. Sometimes the paid plan adds a bunch of features I technically don't need. With the source code, I can remove those, hook up Claude Code, and add the few things I actually want. That's the whole point of open source for me. I can use the app the way I want to use it.</p>
+
+          <p>Video editing was a beautiful use case for this. I tried <a target="_blank" rel="noopener noreferrer" href="https://www.cardboard.ai/">Cardboard</a> once. It was just awesome. I've been following the founder for a while, and I love the product. But I didn't want to pay. Video editing is a hobby for me, and I know how to do it. Still, the amount of time an editing agent saves is massive. It's too good not to use. So I looked for an alternative, found <a target="_blank" rel="noopener noreferrer" href="https://github.com/palmier-io/palmier-pro">Palmier Pro</a>, whose earlier releases are open source, and changed the source code a bit to hook up my Claude Code and remove the features I didn't need.</p>
+
+          <p>I do the same kind of thing with Codex for my <a target="_blank" rel="noopener noreferrer" href="https://github.com/BHUVAN-RJ/Auto-Apply">job autopilot</a>. Earlier, I would run through about $10 a week in API credits tailoring resumes, and I wasn't even applying that heavily. Now I've 50x'd my applications. I get Codex through my college, and I still haven't run out of tokens. The biggest drawback is speed. Invoking the agent and getting a result takes time, but for my own apps, I'm fine with that. While writing this, I found <a target="_blank" rel="noopener noreferrer" href="https://antran.app/blogs/2025/claude_code_max_api/">other people doing the same thing</a> and <a target="_blank" rel="noopener noreferrer" href="https://github.com/zeus-12/llm-proxy">projects that package it up properly</a>.</p>
+
+          <p><em>P.S. I use this locally for my own apps. Check your provider's terms if you try it.</em></p>
+
+          <p class="essay-back"><a href="essays.html">Back to essays</a></p>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <span><a target="_blank" rel="noopener noreferrer" href="https://github.com/BHUVAN-RJ">GitHub</a> &middot; <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/bhuvan-rajanahally-jayakumar">LinkedIn</a> &middot; <a target="_blank" rel="noopener noreferrer" href="mailto:rajanaha@usc.edu">Email</a></span>
+    <span>&copy; 2026</span>
+  </footer>
+  <script src="js/theme.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "803ee68db8aa4fab97fc5fe91245f825"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
